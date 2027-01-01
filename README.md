@@ -1,3 +1,5 @@
+<img src="logo.svg" alt="The logo: an A, with scissors cutting a strip of film" width="120">
+
 # Askew Assist
 
 **Finds the good moments in a long stream, cuts them into short clips and posts the ones you approve.**
